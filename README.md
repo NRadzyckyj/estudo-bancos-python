@@ -2,6 +2,8 @@
 
 Como evoluíram a rentabilidade, a carteira de crédito e a inadimplência do Itaú Unibanco, do Bradesco e do Santander Brasil no 3T26? O estudo usa o 3T25 para a comparação anual e o 2T26 para a comparação trimestral.
 
+**Aprofundamento por modalidade.** A [análise de crédito a veículos para pessoas físicas](VEICULOS.md) compara seis trimestres de carteira e atraso usando a API do IF.data. O estudo decompõe a variação do saldo vencido em efeitos de volume e taxa e inclui uma série reproduzível em Python.
+
 ## Como reproduzir
 
 Com Python 3.11 ou superior, abra o terminal nesta pasta. No Windows, use `py` no lugar de `python` se esse for o comando disponível.
